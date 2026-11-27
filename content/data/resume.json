@@ -1,0 +1,244 @@
+{
+  "headline": "Resume & Experience",
+  "subtitle": "Customer Engineer for AI & Machine Learning at Google — architecting cloud-native data, machine learning, and generative AI platforms across Germany and Europe.",
+  "pdf": {
+    "label": "Download Industry Resume (PDF)",
+    "href": "/documents/sanchit-resume.pdf"
+  },
+  "inspiration": {
+    "quote": "Simplicity is the ultimate sophistication.",
+    "author": "Leonardo da Vinci"
+  },
+  "experience": [
+    {
+      "id": "google",
+      "company": "Google",
+      "title": "Customer Engineer (AI & Machine Learning)",
+      "start": "Aug 2025",
+      "end": "Present",
+      "location": "Munich, Germany",
+      "summary": "Supporting enterprise clients across Germany and the DACH region to conceptualize, architect, and integrate production AI and ML solutions on Google Cloud Platform.",
+      "highlights": [
+        "Driving enterprise AI adoption and end-to-end production implementation using Google Cloud's AI/ML portfolio.",
+        "Designing auditable Graph RAG, multi-agent systems, and scalable model serving architectures for regulated industries."
+      ],
+      "technologies": ["Vertex AI", "Gemini", "Spanner Graph", "TensorFlow", "JAX", "Cloud Run", "GKE", "BigQuery"]
+    },
+    {
+      "id": "microsoft",
+      "company": "Microsoft",
+      "title": "Cloud Solution Architect (Data & AI)",
+      "start": "Jan 2023",
+      "end": "Jul 2025",
+      "location": "Munich, Germany",
+      "summary": "Helped German and European enterprise customers architect and deploy high-impact Data and AI solutions on the Microsoft Azure cloud.",
+      "highlights": [
+        "Partnered with enterprise engineering teams to design and deploy scalable AI/ML platforms, specializing in Generative AI industry applications.",
+        "Architected enterprise RAG solutions, GenAI agents, and industrial copilot workloads across manufacturing and European enterprise accounts."
+      ],
+      "technologies": ["Azure OpenAI", "Azure AI Foundry", "Azure Databricks", "Azure AI Services", "Azure ML", "Azure AI Search", "RAG", "GenAI Agents", "Industrial Copilots"]
+    },
+    {
+      "id": "rubinstein-senior",
+      "company": "Rubinstein & Schmiedel AG",
+      "title": "Senior Software Engineer & Senior Data Engineer",
+      "start": "Aug 2022",
+      "end": "Jan 2023",
+      "location": "Munich, Germany",
+      "summary": "Senior software and data engineer helping build one of Europe's first fully AI-driven algorithmic cryptocurrency funds.",
+      "highlights": [
+        "Engineered core infrastructure for Europe's first fully automated cryptocurrency fund, driving stability across Trader and MLOps workflows.",
+        "Built and maintained AI trading applications and on-premises machine learning infrastructure supporting high-frequency operations."
+      ],
+      "technologies": ["Python", "Kubernetes", "Helm", "MLFlow", "Prometheus", "Elasticsearch", "Celery", "RabbitMQ", "ArgoCD", "Docker"]
+    },
+    {
+      "id": "rubinstein-swe",
+      "company": "Rubinstein & Schmiedel AG",
+      "title": "Software Engineer",
+      "start": "Aug 2021",
+      "end": "Aug 2022",
+      "location": "Munich, Germany",
+      "summary": "Developed scalable software and API endpoints, managed Kubernetes deployments, MLOps tooling, and Infrastructure-as-Code across on-premises hardware and Azure.",
+      "highlights": [
+        "Designed and optimized scalable API endpoints and Kubernetes clusters to support high-frequency trading operations.",
+        "Automated cluster provisioning, observability, and deployment pipelines with Helm, ArgoCD, and Prometheus."
+      ],
+      "technologies": ["Python", "Kubernetes", "Helm", "Docker", "ArgoCD", "Infrastructure-as-Code", "Azure"]
+    },
+    {
+      "id": "data-reply",
+      "company": "Data Reply GmbH",
+      "title": "Big Data Engineer",
+      "start": "Mar 2019",
+      "end": "Aug 2021",
+      "location": "Munich, Germany",
+      "summary": "Delivered cloud-native distributed computing and data engineering solutions for major automotive and aviation clients across AWS, Azure, and GCP.",
+      "highlights": [
+        "Delivered end-to-end cloud-native big data pipelines and distributed streaming systems for automotive and aviation accounts.",
+        "Developed and deployed an enterprise conversational AI chatbot platform on Microsoft Azure using Kubernetes, Terraform, Bot Framework, and Cognitive Services."
+      ],
+      "technologies": ["AWS", "Azure", "GCP", "Apache Kafka", "Apache Spark", "Docker", "Kubernetes", "Terraform", "Prometheus", "Elasticsearch", "Scala", "Python", "Node.js"]
+    },
+    {
+      "id": "audi",
+      "company": "AUDI AG",
+      "title": "Data Scientist & Master Thesis Student",
+      "start": "Jan 2018",
+      "end": "Jan 2019",
+      "location": "Neckarsulm / Stuttgart Area, Germany",
+      "summary": "Member of the TechHub Data Driven Production team, leveraging Big Data, IoT, and AI to enable smart-factory manufacturing.",
+      "highlights": [
+        "Developed middleware for Industry 4.0 applications to reliably process and transport high-volume IoT factory telemetry.",
+        "Authored and defended a Master Thesis on a Data Governance Framework with a focus on Data Quality for IoT Applications (jointly supervised with RWTH Aachen)."
+      ],
+      "technologies": ["Big Data", "Industry 4.0", "IoT Middleware", "Data Governance", "Data Quality", "Python"]
+    }
+  ],
+  "researchExperience": [
+    {
+      "role": "Research Assistant",
+      "organization": "Chair of Databases and Information Systems (i5 / DBIS), RWTH Aachen University",
+      "location": "Aachen, Germany",
+      "summary": "Conducted ontology matching and patent classification research for the mi-Mappa medical-engineering project under PD Dr. Christoph Quix and Dr. Sandra Geisler."
+    },
+    {
+      "role": "Summer Research Intern",
+      "organization": "Knowledge Mining & Assessment Group, TU Darmstadt",
+      "location": "Darmstadt, Germany",
+      "summary": "Undergraduate research internship in text and knowledge mining."
+    },
+    {
+      "role": "Research Intern",
+      "organization": "Department of Health Informatics, C-DAC",
+      "location": "Pune, India",
+      "summary": "Applied informatics engineering at the Center for Development of Advanced Computing."
+    },
+    {
+      "role": "Summer Research Intern",
+      "organization": "University of Wisconsin–Milwaukee",
+      "location": "Milwaukee, USA",
+      "summary": "International undergraduate summer research internship."
+    }
+  ],
+  "education": [
+    {
+      "institution": "RWTH Aachen University",
+      "degree": "M.Sc. in Software Systems Engineering",
+      "period": "Oct 2016 – Jan 2019",
+      "location": "Aachen, Germany",
+      "grade": "GPA: 1.3 (German Scale)",
+      "notes": "Focus on Data & Information Management. Coursework spanning Implementation of Databases, Computer Vision, Virtual Reality, Satisfiability Checking, and Big Data in Medical Informatics."
+    },
+    {
+      "institution": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "degree": "B.Tech (Honours) in Information Technology",
+      "period": "Jul 2012 – Jun 2016",
+      "location": "Allahabad, India",
+      "grade": "GPA: 9.08 / 10.0",
+      "notes": "Government of India Merit Scholarship holder. Bachelor thesis completed with the Chair of Databases and Information Systems at RWTH Aachen."
+    },
+    {
+      "institution": "Delhi Public School, Patna",
+      "degree": "Higher Secondary Schooling",
+      "period": "Completed 2012",
+      "location": "Patna, India",
+      "grade": "93.6%",
+      "notes": "Science & Mathematics track."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Certified Professional Data Engineer",
+      "issuer": "Google Cloud",
+      "detail": "Implementing data platforms and analytics architectures using Google Cloud technologies."
+    },
+    {
+      "name": "Microsoft Certified: Azure AI Engineer",
+      "issuer": "Microsoft",
+      "detail": "Implementation and development using Azure AI Services and Generative AI."
+    },
+    {
+      "name": "Microsoft Certified: Azure Data Engineer",
+      "issuer": "Microsoft",
+      "detail": "Design and implementation of cloud data platforms and database solutions on Azure."
+    },
+    {
+      "name": "Databricks Certified Associate Developer for Apache Spark 3.0",
+      "issuer": "Databricks",
+      "detail": "Applying Apache Spark 3.0 to large-scale distributed data manipulation."
+    },
+    {
+      "name": "Scrum.org Certified PSM-I & PSPO-I",
+      "issuer": "Scrum.org",
+      "detail": "Professional Scrum Master I and Professional Scrum Product Owner I."
+    }
+  ],
+  "keyCompetencies": [
+    "Technical Leadership",
+    "AI Strategy",
+    "System Design",
+    "Stakeholder Management"
+  ],
+  "skills": [
+    {
+      "category": "Data & AI",
+      "items": ["Generative AI", "Graph RAG & Agents", "Machine Learning", "Big Data", "Apache Spark", "Algorithmic Trading Systems"]
+    },
+    {
+      "category": "Cloud & DevOps",
+      "items": ["Google Cloud Platform (GCP)", "Microsoft Azure", "AWS", "Kubernetes", "Terraform", "MLOps / LLMOps", "Docker", "Helm", "ArgoCD"]
+    },
+    {
+      "category": "Development",
+      "items": ["Python", "TypeScript", "Java", "Scala", "Node.js", "HTML/CSS", "API Development", "Distributed Systems", "SQL / NoSQL"]
+    }
+  ],
+  "languages": [
+    { "name": "English", "proficiency": "Native" },
+    { "name": "Hindi", "proficiency": "Native" },
+    { "name": "German", "proficiency": "Professional (DSM Level B1, RWTH Aachen)" }
+  ],
+  "achievements": [
+    {
+      "title": "Best Presentation Award",
+      "detail": "IDEA League Summer School on Responsible Robotics and AI, TU Delft, The Netherlands (Aug 2017)."
+    },
+    {
+      "title": "Government of India Merit Scholarship Holder",
+      "detail": "Awarded for academic merit to pursue Bachelor studies in Computer Science & Information Technology."
+    },
+    {
+      "title": "Stage Performance at Theater Aachen",
+      "detail": "Performed Hindustani classical vocal music during Indischer Abend, organized by the Deutsch-Indische Gesellschaft e.V."
+    }
+  ],
+  "volunteering": [
+    {
+      "title": "Village Education Volunteer — Jhalwa, Allahabad",
+      "detail": "Volunteered to teach children in the village of Jhalwa near IIIT Allahabad."
+    },
+    {
+      "title": "SPICMACAY Volunteer",
+      "detail": "Volunteered with the NGO promoting Indian classical music and culture; helped organize two national conventions."
+    },
+    {
+      "title": "Cultural Council & Music Club Lead",
+      "detail": "Led the university Cultural Council and Music Club at IIIT Allahabad and helped organize the annual cultural festival."
+    }
+  ],
+  "interests": [
+    {
+      "title": "Hindustani Classical Music",
+      "detail": "Trained classical vocalist in the traditional North Indian Hindustani style."
+    },
+    {
+      "title": "Writing & Blogging",
+      "detail": "Long-form essays on AI, privacy, ethics, algorithms, and musicology on sanchitalekh.in."
+    },
+    {
+      "title": "Debating & Mountains",
+      "detail": "Active interest in technology, society, policy, and Alpine mountain trails."
+    }
+  ]
+}

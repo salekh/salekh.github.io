@@ -1,0 +1,292 @@
+{
+  "splash": {
+    "wordmark": "Sanchit Alekh",
+    "monogram": "सं",
+    "caption": "AI & Machine Learning · Munich"
+  },
+  "hero": {
+    "eyebrow": "Customer Engineer, AI & Machine Learning · Google",
+    "headline": "Building enterprise AI systems grounded in clarity, rigor, and trust.",
+    "subtitle": "Helping organizations across Germany and DACH take generative AI, Graph RAG, and agentic platforms from architecture whiteboard to durable production — alongside research, writing, and Hindustani classical music.",
+    "primaryCta": {
+      "label": "Selected work",
+      "href": "#work"
+    },
+    "secondaryCta": {
+      "label": "Resume & experience",
+      "href": "/resume/"
+    },
+    "meta": [
+      "Munich, Germany",
+      "Google Cloud · ex-Microsoft",
+      "Cloud · AI · Music · Mountains"
+    ]
+  },
+  "story": {
+    "eyebrow": "Story",
+    "heading": "From semantic ontologies to enterprise-scale agentic AI.",
+    "lead": "Over a decade across India and Germany, my work has lived where academic curiosity meets production engineering.",
+    "paragraphs": [
+      "My path began with an Honours degree in Information Technology at IIIT Allahabad and a Master's in Software Systems Engineering at RWTH Aachen University, where I researched ontology matching for medical-engineering patents, smart-city semantic graphs, human-centric privacy, and statistical raga recognition.",
+      "In German industry, I built Industry 4.0 IoT middleware and a data quality governance framework at AUDI AG, shipped cloud-native data platforms and enterprise conversational assistants at Data Reply, and engineered the Kubernetes and MLOps backbone for Europe's first fully AI-driven cryptocurrency fund at Rubinstein & Schmiedel AG.",
+      "After advising European enterprises as a Cloud Solution Architect for Data & AI at Microsoft, I joined Google in Munich as a Customer Engineer for AI & Machine Learning—partnering with engineering leaders across Germany and DACH to design auditable Graph RAG systems, agentic workflows, and resilient AI platforms on Google Cloud."
+    ],
+    "metrics": [
+      { "value": "10+", "label": "Years across AI, data & distributed systems" },
+      { "value": "7", "label": "Peer-reviewed papers & research preprints" },
+      { "value": "5", "label": "Cloud, Spark & agile certifications" },
+      { "value": "DACH", "label": "Enterprise AI advisory from Munich" }
+    ],
+    "cta": {
+      "label": "Explore full career timeline",
+      "href": "/resume/"
+    }
+  },
+  "pillars": {
+    "eyebrow": "Principles",
+    "heading": "Five ideas that guide my craft.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Enterprise AI, built to endure",
+        "description": "Demos are easy; dependable systems are hard. I focus on architecture, observability, and clean abstractions that hold up under real enterprise scale long after launch day.",
+        "motif": "architecture"
+      },
+      {
+        "number": "02",
+        "title": "Graph RAG & trustworthy agents",
+        "description": "Combining structured knowledge graphs like Spanner Graph with agentic reasoning turns opaque generation into traceable, auditable answers enterprises can actually stand behind.",
+        "motif": "graph"
+      },
+      {
+        "number": "03",
+        "title": "Research rigor meets production",
+        "description": "A background in ontology matching, privacy by design, and formal evaluation keeps practical engineering honest—measuring what matters instead of chasing hype.",
+        "motif": "rigor"
+      },
+      {
+        "number": "04",
+        "title": "Open knowledge & community",
+        "description": "Writing, open-source reference architectures, crash courses, and live workshops turn hard-won lessons into shared leverage for builders across the ecosystem.",
+        "motif": "community"
+      },
+      {
+        "number": "05",
+        "title": "Hindustani classical music & mountains",
+        "description": "Classical raga singing teaches patience, grammar, and improvisation; the Alps teach perspective. Both remind me that simplicity is the ultimate sophistication.",
+        "motif": "raga"
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Practice",
+    "heading": "Where I focus my engineering.",
+    "subtitle": "Select any area to see the architectures, tools, and problems I work on most.",
+    "items": [
+      {
+        "id": "genai-agents",
+        "title": "Generative AI & Agentic Systems",
+        "short": "Designing multi-agent workflows, tool use, and enterprise guardrails on Vertex AI and Gemini.",
+        "detail": "From Google ADK managed agents and A2UI interactive interfaces to enterprise integration via StreamAssist, I help teams move beyond single-prompt chatbots to verifiable agentic applications.",
+        "tags": ["Vertex AI", "Gemini", "Google ADK", "A2UI"]
+      },
+      {
+        "id": "graph-rag",
+        "title": "Production Graph RAG & Spanner",
+        "short": "Pairing knowledge graphs with LLM retrieval for auditable, multi-hop enterprise reasoning.",
+        "detail": "Architecting Spanner Graph pipelines that unify relational, vector, and graph queries—enabling regulated finance, legal, and supply-chain teams to trace every agent claim back to source evidence.",
+        "tags": ["Spanner Graph", "Graph RAG", "Hybrid Retrieval", "Auditability"]
+      },
+      {
+        "id": "cloud-architecture",
+        "title": "Cloud Architecture on GCP & Azure",
+        "short": "End-to-end cloud-native AI and data platform design across Google Cloud and Microsoft Azure.",
+        "detail": "Deep hands-on experience designing production environments across Vertex AI, GKE, Cloud Run, BigQuery, Azure OpenAI, Azure AI Foundry, and Databricks with clean infrastructure-as-code.",
+        "tags": ["GCP", "Azure", "Terraform", "Cloud Run & GKE"]
+      },
+      {
+        "id": "llm-monitoring",
+        "title": "LLM Evaluation & Model Monitoring",
+        "short": "Day-2 observability, quality evaluation, and cost/latency telemetry for foundation models.",
+        "detail": "Building reusable monitoring dashboards, structured tracing, and evaluation harnesses for Gemini and Claude deployments so engineering teams catch drift and regressions early.",
+        "tags": ["Model Monitoring", "Observability", "Evaluation", "Prometheus"]
+      },
+      {
+        "id": "semantic-web",
+        "title": "Semantic Web & Knowledge Graphs",
+        "short": "Formal ontologies, schema matching, and data quality governance rooted in peer-reviewed research.",
+        "detail": "Applying OWL ontology engineering, biomedical taxonomy alignment, and metadata governance to structure heterogeneous industrial, medical, and civic datasets.",
+        "tags": ["OWL Ontologies", "Ontology Matching", "Data Governance", "Linked Data"]
+      },
+      {
+        "id": "distributed-mlops",
+        "title": "Distributed Systems & MLOps",
+        "short": "High-reliability data pipelines, Kubernetes clusters, and automated ML lifecycles.",
+        "detail": "Battle-tested across algorithmic trading infrastructure, automotive IoT telemetry, and enterprise streaming platforms using Kubernetes, Helm, ArgoCD, Kafka, Spark, and MLFlow.",
+        "tags": ["Kubernetes", "Apache Spark", "Kafka", "MLOps & ArgoCD"]
+      },
+      {
+        "id": "advisory-workshops",
+        "title": "Technical Advisory & Executive Workshops",
+        "short": "Translating frontier AI into concrete engineering roadmaps through live masterclasses and labs.",
+        "detail": "Delivering hands-on studios at Google Cloud Summit DACH, 3 Minutes of AI IRL Munich, and focused architecture sprints that align executive strategy with production code.",
+        "tags": ["Cloud Summit DACH", "Workshops", "AI Strategy", "System Design"]
+      },
+      {
+        "id": "computational-musicology",
+        "title": "Computational Musicology & Signal Processing",
+        "short": "Statistical analysis of Hindustani classical ragas, pitch distributions, and melodic structure.",
+        "detail": "Bridging lifelong vocal training with machine learning—using pitch tracking, kernel-density representations, and probabilistic classification to model raga identity and tonic estimation.",
+        "tags": ["Signal Processing", "Pitch Modeling", "Hindustani Ragas", "MIR"]
+      }
+    ]
+  },
+  "marquee": {
+    "label": "Organizations, universities & venues along the journey",
+    "items": [
+      "Google Cloud",
+      "Microsoft",
+      "AUDI AG",
+      "Rubinstein & Schmiedel",
+      "Data Reply",
+      "RWTH Aachen",
+      "IIIT Allahabad",
+      "TU Delft · IDEA League",
+      "Springer",
+      "IEEE"
+    ]
+  },
+  "chapters": {
+    "eyebrow": "Chapters",
+    "heading": "The path that shaped the work.",
+    "subtitle": "Eight chapters across enterprise engineering, academic research, and classical music.",
+    "items": [
+      {
+        "id": "google",
+        "name": "Google",
+        "role": "Customer Engineer, AI & ML",
+        "period": "Aug 2025 – Present",
+        "location": "Munich, Germany",
+        "summary": "Partnering with enterprise teams across Germany and DACH to conceptualize, architect, and deploy production AI/ML and agentic systems on Vertex AI, Gemini, Spanner Graph, GKE, and BigQuery.",
+        "usePortrait": true,
+        "image": "/images/generated/portrait-editorial.png",
+        "fallbackImage": "/images/profile.jpg"
+      },
+      {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "role": "Cloud Solution Architect, Data & AI",
+        "period": "Jan 2023 – Jul 2025",
+        "location": "Munich, Germany",
+        "summary": "Architected generative AI platforms, RAG pipelines, industrial copilots, and enterprise data solutions for German and European customers on Azure OpenAI, Azure AI Foundry, and Databricks.",
+        "usePortrait": false,
+        "image": "/images/generated/work-agentic-ai.png",
+        "fallbackImage": "/images/profile.jpg"
+      },
+      {
+        "id": "rubinstein-schmiedel",
+        "name": "Rubinstein & Schmiedel AG",
+        "role": "Senior Software & Data Engineer",
+        "period": "Aug 2021 – Jan 2023",
+        "location": "Munich, Germany",
+        "summary": "Engineered core APIs, Kubernetes clusters, and on-premises MLOps infrastructure for Europe's first fully AI-driven algorithmic cryptocurrency fund.",
+        "usePortrait": false,
+        "image": "/images/generated/work-graph-rag.png",
+        "fallbackImage": "/images/profile.jpg"
+      },
+      {
+        "id": "data-reply",
+        "name": "Data Reply GmbH",
+        "role": "Big Data Engineer",
+        "period": "Mar 2019 – Aug 2021",
+        "location": "Munich, Germany",
+        "summary": "Delivered cloud-native distributed data platforms across AWS, Azure, and GCP for automotive and aviation clients, and built an enterprise conversational AI chatbot platform on Azure.",
+        "usePortrait": false,
+        "image": "/images/generated/work-agentic-ai.png",
+        "fallbackImage": "/images/profile.jpg"
+      },
+      {
+        "id": "audi",
+        "name": "AUDI AG",
+        "role": "Data Scientist & Master Thesis",
+        "period": "Jan 2018 – Jan 2019",
+        "location": "Neckarsulm, Germany",
+        "summary": "Built Industry 4.0 IoT data middleware in the TechHub Data Driven Production team and authored a Master Thesis on a Data Governance Framework for IoT Data Quality.",
+        "usePortrait": false,
+        "image": "/images/generated/work-mountains-dach.png",
+        "fallbackImage": "/images/profile.jpg"
+      },
+      {
+        "id": "rwth-aachen",
+        "name": "RWTH Aachen University",
+        "role": "M.Sc. Software Systems Engineering · 1.3",
+        "period": "Oct 2016 – Jan 2019",
+        "location": "Aachen, Germany",
+        "summary": "Focused on Data & Information Management at the Chair of Databases and Information Systems (i5); published ontology matching research and won Best Presentation at TU Delft's IDEA League Summer School.",
+        "usePortrait": false,
+        "image": "/images/generated/work-research-ontology.png",
+        "fallbackImage": "/images/idealeague.jpg"
+      },
+      {
+        "id": "iiit-allahabad",
+        "name": "IIIT Allahabad",
+        "role": "B.Tech (Honours) IT · 9.08 / 10",
+        "period": "Jul 2012 – Jun 2016",
+        "location": "Allahabad, India",
+        "summary": "Government of India Merit Scholar. Published IEEE papers on smart-city ontologies and biometric verification, led the Cultural Council & Music Club, and taught children in Jhalwa village.",
+        "usePortrait": false,
+        "image": "/images/generated/work-research-ontology.png",
+        "fallbackImage": "/images/profile.jpg"
+      },
+      {
+        "id": "hindustani-music",
+        "name": "Hindustani Classical Music",
+        "role": "Vocalist & Cultural Organizer",
+        "period": "Ongoing",
+        "location": "Theater Aachen & SPICMACAY",
+        "summary": "Trained in traditional North Indian classical vocal music. Performed at Theater Aachen during Indischer Abend (Deutsch-Indische Gesellschaft e.V.) and organized two SPICMACAY national conventions.",
+        "usePortrait": false,
+        "image": "/images/generated/music-stage-editorial.png",
+        "fallbackImage": "/images/dig2.jpg"
+      }
+    ]
+  },
+  "beyondEngineering": {
+    "eyebrow": "Beyond Engineering",
+    "heading": "Music, mountains, and quiet craft.",
+    "pillars": ["Cloud", "AI", "Music", "Mountains"],
+    "body": "Outside enterprise cloud architecture, I am a trained Hindustani classical vocalist. I have performed on stage at Theater Aachen during Indischer Abend (organized by the Deutsch-Indische Gesellschaft e.V.) and volunteered with SPICMACAY to organize two national classical music conventions. Between ragas and the Bavarian Alps, music and mountains keep the engineering grounded.",
+    "quote": {
+      "text": "Simplicity is the ultimate sophistication.",
+      "author": "Leonardo da Vinci"
+    },
+    "secondaryQuote": {
+      "text": "Out beyond ideas of wrongdoing and rightdoing there is a field. I'll meet you there.",
+      "author": "Rumi"
+    },
+    "stageImage": {
+      "src": "/images/generated/music-stage-editorial.png",
+      "fallbackSrc": "/images/dig2.jpg",
+      "alt": "Sanchit Alekh singing Hindustani classical music on stage at Theater Aachen during Indischer Abend",
+      "caption": "Indischer Abend · Theater Aachen"
+    },
+    "mountainImage": {
+      "src": "/images/generated/work-mountains-dach.png",
+      "alt": "Sunlit Alpine mountain ridgelines above morning mist in the DACH region"
+    }
+  },
+  "cta": {
+    "eyebrow": "Get in touch",
+    "heading": "Let's build thoughtful AI systems together.",
+    "body": "Open to conversations on enterprise AI architecture, Graph RAG, technical speaking, and research collaborations — from Munich across Europe and beyond.",
+    "primaryCta": {
+      "label": "Connect on LinkedIn",
+      "href": "https://www.linkedin.com/in/sanchitalekh/"
+    },
+    "secondaryCta": {
+      "label": "Download Resume (PDF)",
+      "href": "/documents/sanchit-resume.pdf"
+    },
+    "email": "san.alekh@gmail.com"
+  }
+}

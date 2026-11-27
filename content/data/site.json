@@ -1,0 +1,72 @@
+{
+  "name": "Sanchit Alekh",
+  "shortName": "Sanchit",
+  "monogram": "सं",
+  "domain": "sanchitalekh.in",
+  "url": "https://sanchitalekh.in",
+  "title": "Sanchit Alekh — AI/ML Customer Engineer, Architect & Researcher",
+  "titleTemplate": "%s — Sanchit Alekh",
+  "role": "Customer Engineer, AI & Machine Learning at Google",
+  "location": "Munich, Germany",
+  "region": "DACH",
+  "tagline": "Enterprise AI systems, knowledge graphs, and human craft — from Munich.",
+  "description": "Personal website of Sanchit Alekh, Customer Engineer for AI & Machine Learning at Google in Munich. Enterprise AI architecture, Graph RAG, peer-reviewed research, essays, and Hindustani classical music.",
+  "email": "san.alekh@gmail.com",
+  "resumePdf": "/documents/sanchit-resume.pdf",
+  "pillarsLine": ["Cloud", "AI", "Music", "Mountains"],
+  "motto": {
+    "quote": "Simplicity is the ultimate sophistication.",
+    "author": "Leonardo da Vinci"
+  },
+  "portrait": {
+    "defaultSrc": "/images/generated/portrait-editorial.png",
+    "overrideFile": "images/portrait-featured.jpg",
+    "overrideSrc": "/images/portrait-featured.jpg",
+    "fallbackSrc": "/images/profile.jpg",
+    "alt": "Portrait of Sanchit Alekh, AI/ML Customer Engineer at Google in Munich"
+  },
+  "nav": [
+    { "id": "story", "label": "Story", "href": "/#story" },
+    { "id": "work", "label": "Work", "href": "/#work" },
+    { "id": "resume", "label": "Resume", "href": "/resume/" },
+    { "id": "publications", "label": "Publications", "href": "/publications/" },
+    { "id": "blog", "label": "Writing", "href": "/blog/" }
+  ],
+  "social": [
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/sanchitalekh",
+      "href": "https://www.linkedin.com/in/sanchitalekh/"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@salekh",
+      "href": "https://github.com/salekh"
+    },
+    {
+      "id": "scholar",
+      "label": "Google Scholar",
+      "handle": "AtgedNQAAAAJ",
+      "href": "https://scholar.google.com/citations?user=AtgedNQAAAAJ&hl=en"
+    },
+    {
+      "id": "researchgate",
+      "label": "ResearchGate",
+      "handle": "Sanchit-Alekh",
+      "href": "https://www.researchgate.net/profile/Sanchit-Alekh"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "san.alekh@gmail.com",
+      "href": "mailto:san.alekh@gmail.com"
+    }
+  ],
+  "footer": {
+    "note": "Built with zero external dependencies, quiet typography, and respect for the craft.",
+    "copyrightHolder": "Sanchit Alekh",
+    "locationLine": "Munich, Germany · DACH"
+  }
+}

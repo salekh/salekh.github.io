@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <style>
+    .bg { fill: #FF9D69; }
+    .fg { fill: #3E2002; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #3E2002; }
+      .fg { fill: #C8FDAB; }
+    }
+  </style>
+  <rect class="bg" width="1000" height="1000" rx="160"/>
+  <g class="fg" transform="translate(236 125) scale(0.88)">
+    <circle cx="450" cy="50" r="50"/>
+    <path fill-rule="evenodd" d="M 0 150 H 600 V 250 H 500 V 850 A 100 100 0 0 1 400 750 V 550 H 350 A 100 100 0 0 1 275 516.14 A 100 100 0 0 1 200 550 H 150 V 750 H 300 V 850 H 100 A 50 50 0 0 1 50 800 V 550 A 50 50 0 0 1 0 500 V 450 H 200 V 250 H 0 Z M 300 250 V 450 H 400 V 250 Z"/>
+  </g>
+</svg>

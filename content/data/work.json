@@ -1,0 +1,126 @@
+{
+  "eyebrow": "Featured Work & Speaking",
+  "heading": "Recent talks, open source, and engineering guides.",
+  "subtitle": "Selected 2025–2026 work across enterprise Graph RAG, agentic frameworks, model observability, and technical writing.",
+  "githubProfile": "https://github.com/salekh",
+  "items": [
+    {
+      "id": "production-graph-rag-dach-2026",
+      "title": "Production Graph RAG for the Enterprise",
+      "category": "Speaking · Masterclass",
+      "year": "2026",
+      "venue": "Google Cloud Summit DACH 2026 · Studio 7, Frankfurt",
+      "summary": "Building auditable, trustworthy enterprise AI agents with Spanner Graph across supply chain, finance, and legal domains.",
+      "details": "Hands-on Studio 7 masterclass in Frankfurt demonstrating how Spanner Graph combines relational integrity, vector search, and multi-hop graph traversal so enterprise agents trace complex supply-chain incidents with verifiable citations instead of hallucinations.",
+      "tags": ["Spanner Graph", "Graph RAG", "Gemini", "Enterprise Agents"],
+      "image": "/images/generated/work-graph-rag.png",
+      "links": [
+        {
+          "label": "Companion Repo",
+          "href": "https://github.com/salekh/cloud-summit-dach-2026"
+        },
+        {
+          "label": "Summit Program",
+          "href": "https://cloudonair.withgoogle.com/events/google-cloud-summit-dach-2026?tab=program"
+        }
+      ]
+    },
+    {
+      "id": "swe-in-the-age-of-ai",
+      "title": "Software Engineering in the Age of AI",
+      "category": "Writing · Book",
+      "year": "2026",
+      "venue": "Open-Source Technical Book (LaTeX)",
+      "summary": "An open-source book on LLM fundamentals, agent engineering patterns, and enterprise software practices for AI-native teams.",
+      "details": "Synthesizes field lessons from enterprise AI architecture into structured chapters covering model mechanics, agent orchestration, evaluation discipline, and real-world engineering case studies.",
+      "tags": ["AI-Native SWE", "LLM Fundamentals", "Agent Engineering", "LaTeX"],
+      "image": "/images/generated/work-research-ontology.png",
+      "links": [
+        {
+          "label": "View Book Source",
+          "href": "https://github.com/salekh/swe-ai"
+        }
+      ]
+    },
+    {
+      "id": "3-minutes-of-ai-irl-munich",
+      "title": "3 Minutes of AI IRL — Munich",
+      "category": "Community · Live Event",
+      "year": "2025",
+      "venue": "Google Cloud IRL Series · Munich",
+      "summary": "In-real-life Munich forum pairing crisp 3-minute AI demos with intimate 20-minute architectural discussions and Tech Corner whiteboarding.",
+      "details": "Brought together enterprise builders, startups, and Google Data & AI Specialist Engineers in Munich to test new agentic tools, sketch production architectures, and exchange real deployment lessons.",
+      "tags": ["Google Cloud", "Munich AI", "Agentic Demos", "Architecture"],
+      "image": "/images/generated/work-mountains-dach.png",
+      "links": [
+        {
+          "label": "Event Page",
+          "href": "https://rsvp.withgoogle.com/events/3-minutes-of-ai-irl-event-munich-2025/home"
+        }
+      ]
+    },
+    {
+      "id": "ai-research-pulse",
+      "title": "AI Research Pulse",
+      "category": "Open Source · TypeScript",
+      "year": "2026",
+      "venue": "github.com/salekh/ai-research-pulse",
+      "summary": "Organizing and unlocking actionable research insights from papers published across top AI labs.",
+      "details": "A TypeScript application built to help AI practitioners track frontier papers, surface architectural themes, and turn fast-moving research literature into structured engineering reference notes.",
+      "tags": ["TypeScript", "AI Research", "Knowledge Synthesis", "LLMs"],
+      "image": "/images/generated/work-research-ontology.png",
+      "links": [
+        {
+          "label": "GitHub Repo",
+          "href": "https://github.com/salekh/ai-research-pulse"
+        }
+      ]
+    },
+    {
+      "id": "managed-agents-a2ui",
+      "title": "Managed Agents & A2UI Ecosystem",
+      "category": "Open Source · Agentic AI",
+      "year": "2026",
+      "venue": "Google ADK & Gemini Enterprise",
+      "summary": "Reference repositories for ADK-orchestrated managed agents and rich, component-driven interactive agent UIs with A2UI.",
+      "details": "Combines backend multi-agent orchestration (adk-managed-agents) with rich frontend rendering (a2ui-starter), showing how enterprise agents move beyond plain text streams into interactive web workflows.",
+      "tags": ["Google ADK", "A2UI", "Python", "Gemini Enterprise"],
+      "image": "/images/generated/work-agentic-ai.png",
+      "links": [
+        {
+          "label": "adk-managed-agents",
+          "href": "https://github.com/salekh/adk-managed-agents"
+        },
+        {
+          "label": "a2ui-starter",
+          "href": "https://github.com/salekh/a2ui-starter"
+        }
+      ]
+    },
+    {
+      "id": "enterprise-monitoring-workshops",
+      "title": "Enterprise Model Monitoring & Gemini Workshops",
+      "category": "Production Ops · Workshops",
+      "year": "2025–2026",
+      "venue": "GCP Observability, Teams Integration & Workshops",
+      "summary": "GCP model monitoring dashboards for Claude models, Gemini Enterprise agents in Microsoft Teams via StreamAssist, and hands-on agent workshops.",
+      "details": "Open-source operational templates and workshop curricula bridging day-2 model observability (geap-model-monitoring), enterprise workplace integration (gemini-for-teams), and practitioner enablement (agents-workshop-dublin).",
+      "tags": ["Model Monitoring", "StreamAssist API", "GCP", "Workshops"],
+      "image": "/images/generated/work-agentic-ai.png",
+      "links": [
+        {
+          "label": "geap-model-monitoring",
+          "href": "https://github.com/salekh/geap-model-monitoring"
+        },
+        {
+          "label": "gemini-for-teams",
+          "href": "https://github.com/salekh/gemini-for-teams"
+        },
+        {
+          "label": "agents-workshop-dublin",
+          "href": "https://github.com/salekh/agents-workshop-dublin"
+        }
+      ]
+    }
+  ]
+}

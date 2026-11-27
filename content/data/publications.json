@@ -1,0 +1,112 @@
+{
+  "headline": "Research & Publications",
+  "subtitle": "Peer-reviewed conference papers, workshop proceedings, and research preprints spanning ontology matching, knowledge graphs, privacy, biometrics, and computational musicology.",
+  "scholarUrl": "https://scholar.google.com/citations?user=AtgedNQAAAAJ&hl=en",
+  "researchGateUrl": "https://www.researchgate.net/profile/Sanchit-Alekh",
+  "stats": {
+    "totalPapers": 7,
+    "totalCitations": 64,
+    "venues": ["Springer", "IEEE Xplore", "OM @ ISWC", "arXiv"]
+  },
+  "items": [
+    {
+      "id": "gdpr-gentle-introduction-2018",
+      "title": "EU General Data Protection Regulation: A Gentle Introduction",
+      "authors": "S. Alekh",
+      "year": 2018,
+      "venue": "arXiv preprint arXiv:1806.03253",
+      "shortVenue": "arXiv",
+      "type": "Preprint",
+      "topic": "Privacy & Policy",
+      "citations": 7,
+      "synopsis": "An accessible technical and regulatory overview of the EU General Data Protection Regulation (DSGVO). Clarifies core statutory definitions—personal data, explicit consent, and profiling—alongside Privacy by Design, security safeguards, organizational data-flow mapping, and practical steps toward compliance.",
+      "link": "https://arxiv.org/abs/1806.03253",
+      "localPdf": "/documents/gdpr.pdf",
+      "relatedPost": "/blog/2018-05-27-understanding-the-gdpr/"
+    },
+    {
+      "id": "human-aspects-privacy-personalization-2018",
+      "title": "Human Aspects and Perception of Privacy in Relation to Personalization",
+      "authors": "S. Alekh",
+      "year": 2018,
+      "venue": "arXiv preprint arXiv:1805.08280",
+      "shortVenue": "arXiv",
+      "type": "Preprint",
+      "topic": "Human-Centric Privacy",
+      "citations": 3,
+      "synopsis": "Privacy is deeply intertwined with human attitudes and behavior, particularly in recommender systems that rely on personal disclosure. Examines the privacy paradox, uncertainty, context-dependence, and malleability in personalization, proposing human-centric best practices including privacy nudges and tailor-made privacy adaptation.",
+      "link": "https://arxiv.org/abs/1805.08280",
+      "localPdf": "/documents/human-privacy.pdf",
+      "slidesPdf": "/documents/privacy-seminar.pdf",
+      "relatedPost": "/blog/2018-01-20-human-privacy/"
+    },
+    {
+      "id": "integrated-ontology-patent-classification-2017",
+      "title": "An Integrated Ontology-Based Approach for Patent Classification in Medical Engineering",
+      "authors": "S. Geisler, C. Quix, R. Hai, S. Alekh",
+      "year": 2017,
+      "venue": "International Conference on Data Integration in the Life Sciences (DILS 2017), Springer LNCS, pp. 38–52",
+      "shortVenue": "Springer · DILS 2017",
+      "type": "Conference Proceedings",
+      "topic": "Ontologies & Knowledge Graphs",
+      "citations": 3,
+      "synopsis": "Medical engineering is an interdisciplinary domain with short innovation cycles in which researchers from diverse disciplines collaborate. To support identifying suitable project partners, this paper presents an integrated patent classification pipeline combining topic modeling, ontology modeling and matching, bibliometric analysis, and data integration—showing that semantic technologies measurably improve classification quality.",
+      "link": "https://link.springer.com/chapter/10.1007/978-3-319-69751-2_5"
+    },
+    {
+      "id": "ontology-matching-patent-classification-2017",
+      "title": "Ontology Matching for Patent Classification",
+      "authors": "C. Quix, S. Geisler, R. Hai, S. Alekh",
+      "year": 2017,
+      "venue": "OM-2017: Proceedings of the Twelfth International Workshop on Ontology Matching @ ISWC, pp. 37–48",
+      "shortVenue": "OM-2017 @ ISWC",
+      "type": "Workshop Proceedings",
+      "topic": "Ontologies & Knowledge Graphs",
+      "citations": 2,
+      "synopsis": "Interdisciplinary research and development projects in medical engineering benefit from well-selected collaboration partners, yet identifying partners across unfamiliar domains is difficult. We propose a twofold Topic Map and Publication approach that aligns the large MeSH biomedical ontology with a medical-engineering competence field ontology, demonstrating that rich semantic ontology alignment substantially improves automated patent categorization.",
+      "link": "https://hal.science/hal-01674668/document#page=45"
+    },
+    {
+      "id": "automatic-raga-recognition-2017",
+      "title": "Automatic Raga Recognition in Hindustani Classical Music",
+      "authors": "S. Alekh",
+      "year": 2017,
+      "venue": "arXiv preprint arXiv:1708.02322",
+      "shortVenue": "arXiv",
+      "type": "Preprint",
+      "topic": "Computational Musicology",
+      "citations": 8,
+      "synopsis": "Raga is the central melodic grammar of Hindustani classical music, defined by intricate microtonal ornamentations and a non-fixed tonic. Presents a simultaneous tonic estimation and automatic raga recognition method using SWIPE pitch tracking, fine-grained kernel-density pitch distributions, and Bhattacharyya nearest-neighbor classification across 31 ragas.",
+      "link": "https://arxiv.org/abs/1708.02322",
+      "localPdf": "/documents/raga-report.pdf",
+      "slidesPdf": "/documents/raga.pdf",
+      "relatedPost": "/blog/2017-05-01-computer-music/"
+    },
+    {
+      "id": "smart-city-events-ontology-2016",
+      "title": "Ontology-Based Classification and Analysis of Non-Emergency Smart-City Events",
+      "authors": "M. Rani, S. Alekh, A. Bhardwaj, A. Gupta, O. P. Vyas",
+      "year": 2016,
+      "venue": "2016 IEEE International Conference on Computational Techniques in Information and Communication Technologies (ICCTICT)",
+      "shortVenue": "IEEE Xplore · ICCTICT 2016",
+      "type": "Conference Proceedings",
+      "topic": "Smart Cities & Semantic Web",
+      "citations": 18,
+      "synopsis": "Urban residents face fragmented reporting workflows for everyday civic issues. Introduces an Open311 ontology and linked open data model to semantically classify non-emergency city events, route citizens to redressal agencies through a unified endpoint, and enable reusable cross-city analytics and visualization.",
+      "link": "https://ieeexplore.ieee.org/abstract/document/7514633"
+    },
+    {
+      "id": "keystroke-face-verification-2015",
+      "title": "Combining Keystroke Dynamics and Face Recognition for User Verification",
+      "authors": "A. Gupta, A. Khanna, A. Jagetia, D. Sharma, S. Alekh, V. Choudhary",
+      "year": 2015,
+      "venue": "2015 IEEE 18th International Conference on Computational Science and Engineering (CSE), Porto, Portugal",
+      "shortVenue": "IEEE Xplore · CSE 2015",
+      "type": "Conference Proceedings",
+      "topic": "Biometrics & Security",
+      "citations": 23,
+      "synopsis": "An unobtrusive, hardware-light bimodal biometric verification system fusing behavioral keystroke dynamics—modeled via Hidden Markov Models over keypress latency and duration—with Eigenfaces facial recognition. Using only standard keyboards and webcams, the combined classifier achieves a 5.4% false acceptance rate and 9.2% false rejection rate.",
+      "link": "https://ieeexplore.ieee.org/abstract/document/7371386"
+    }
+  ]
+}

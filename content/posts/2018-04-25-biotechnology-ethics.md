@@ -1,6 +1,15 @@
 ---
 layout: post
 title: Should Biotechnology take a step back and ponder about Ethical Issues?
+date: 2018-04-25
+tags:
+  - Ethics
+  - Biotechnology
+  - Privacy
+excerpt: >-
+  From clinical trial privacy and biomedical data sharing to genetic patenting
+  and germ-line ethics—why biotechnology's toughest questions belong in open
+  societal dialogue.
 aiOverview: >-
   This post examines the ethical implications of rapid advancements in
   biotechnology. It emphasizes the need for collective societal decision-making
@@ -9,7 +18,7 @@ aiOverview: >-
   must always prioritize human well-being and affordability.
 ---
 
-> "The potential for synthetic biology and biotechnology is vast; we all have an opportunity to create the future together." -Ryan Bethencourt
+> "The potential for synthetic biology and biotechnology is vast; we all have an opportunity to create the future together." — Ryan Bethencourt
 
 Biotechnology has made huge strides over the last few decades. This is reflected in the steadily rising global life expectancy and lower infant mortality rates. However, as technology becomes more advanced and industries grow more powerful, several ethical questions confront us, and the onus to answer them doesn't fall solely on the shoulders of biotechnology researchers. Indeed, since these topics concern each and every human being, the decisions and deliberations must be made collectively by the society by including as many stakeholders as possible.
 

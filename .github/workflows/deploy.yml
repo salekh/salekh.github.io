@@ -1,8 +1,8 @@
-name: Deploy Next.js to GitHub Pages
+name: Deploy Static Site to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches: ["master", "main"]
   workflow_dispatch:
 
 permissions:
@@ -20,23 +20,19 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        
-      - name: Setup Node
+
+      - name: Setup Node 24
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
-          cache: 'npm'
-          
+          node-version: "24"
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
-        
-      - name: Install dependencies
-        run: npm ci
-        
-      - name: Build with Next.js
-        run: npm run build
-        
-      - name: Upload artifact
+
+      - name: Build static site
+        run: node scripts/build.mjs
+
+      - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./out
